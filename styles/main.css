@@ -1,0 +1,24 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+#mapid {
+    height: 450px;
+    border-radius: 1.5rem;
+    z-index: 1;
+}
+
+#message-box {
+    position: fixed;
+    top: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 1rem 2rem;
+    background-color: #10B981;
+    color: white;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
